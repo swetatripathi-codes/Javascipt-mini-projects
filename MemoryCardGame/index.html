@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Memory Card Game</h1>
+
+  <div class="info">
+    <select id="theme">
+      <option value="food">🍕 Food</option>
+      <option value="fruit">🍎 Fruit</option>
+      <option value="vegetable">🥦 Vegetable</option>
+      <option value="toolkit">🛠️ Toolkit</option>
+    </select>
+
+    <select id="board-size">
+      <option value="3x2">🌟 Beginner (3×2)</option>
+      <option value="4x3">🎯 Easy (4×3)</option>
+      <option value="4x4">⚡ Classic (4×4)</option>
+      <option value="5x4">🔥 Medium (5×4)</option>
+      <option value="6x5">💎 Hard (6×5)</option>
+      <option value="8x5">🚀 Expert (8×5)</option>
+      <option value="8x6">👑 Master (8×6)</option>
+    </select>
+
+    <button id="start">Start Game</button>
+    <button id="toggle-mode">🌙/☀️</button>
+  </div>
+
+  <div class="info">
+    <span id="moves">Moves: 0</span>
+    <span id="timer">Time: 0s</span>
+  </div>
+
+  <div class="game-board" id="game-board"></div>
+
+  <div id="message"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
